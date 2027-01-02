@@ -15,7 +15,7 @@
 <script src="/shared/fe0c507dd100.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-PN0QCDCJBL"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN0QCDCJBL");</script>
-<script src="/shared/07ee4ceb8bab.js"></script>
+<script src="/shared/8ea7fb6445f6.js"></script>
 <link rel="canonical" href="https://learnwithanil.in/upsssc-inter-level/mistakes/">
 <meta name="robots" content="noindex,follow">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Learn with Anil"><meta property="og:title" content="My Mistakes – UPSSSC Inter Level Mains | Learn with Anil"><meta property="og:description" content="Your wrong answers, saved to practise again and again."><meta property="og:url" content="https://learnwithanil.in/upsssc-inter-level/mistakes/"><meta property="og:image" content="https://learnwithanil.in/anil.jpg"><meta name="twitter:card" content="summary">
@@ -645,10 +645,14 @@ async function payReturn(params){
 /* Save a decrypted PDF (Anil, 23 Nov 2026: "pdf ... getting downloaded in mobile but not in desktop"). A desktop browser can
    silently block a download that starts long after the click (the PDF is fetched and decrypted first), so when the click was
    more than ~3 s ago, or there was no click at all (?pdf= link), a "Save PDF" button is shown and the student's own click saves it. */
-function savePdf(pdf, name, t0){
+/* Inside the Play Store app (Anil, 2 Jan 2027: an APPSC ASO student could not get the book in the app) a file made in the page
+   may not save on some phones, so the app always shows the "Save PDF" button together with "Open in Chrome", which opens this
+   page in Chrome with ?book= / ?pdf= and downloads the same PDF there (the login is shared with Chrome). */
+function savePdf(pdf, name, t0, again){
   const url = URL.createObjectURL(new Blob([pdf], {type:"application/pdf"}));
   setTimeout(()=>URL.revokeObjectURL(url), 30*60000);
-  if(t0 && Date.now() - t0 < 3000){
+  const twa = document.documentElement.classList.contains("twa");
+  if(t0 && Date.now() - t0 < 3000 && !twa){
     const a = document.createElement("a"); a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
     toast("Your PDF is downloading. For your personal study only."); return;
   }
@@ -662,7 +666,17 @@ function savePdf(pdf, name, t0){
   x.style.cssText = "border:0;background:none;font-size:18px;cursor:pointer;color:#555";
   a.addEventListener("click", ()=>{ setTimeout(()=>box.remove(), 300); toast("Your PDF is downloading. For your personal study only."); });
   x.addEventListener("click", ()=>box.remove());
-  box.append(t, a, x); document.body.appendChild(box);
+  box.append(t, a);
+  if(twa && again){
+    const web = "https://" + location.host + location.pathname + "?" + again;
+    const c = document.createElement("a"); c.textContent = "Open in Chrome";
+    c.href = "intent://" + location.host + location.pathname + "?" + again + "#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=" + encodeURIComponent(web) + ";end";
+    c.style.cssText = "border:2px solid #0E7A43;color:#0E7A43;padding:7px 14px;border-radius:8px;font-weight:700;text-decoration:none";
+    const h = document.createElement("span"); h.style.cssText = "flex-basis:100%;font-size:13px;color:#555";
+    h.textContent = "If the PDF does not save in the app, tap Open in Chrome: it downloads there.";
+    box.append(c, x, h);
+  } else box.append(x);
+  document.body.appendChild(box);
 }
 
 /* Study books (since 26 Oct 2026 part of the All-in-One Pass): /books/<file> is encrypted; the payments script gives its key only to
@@ -679,7 +693,7 @@ async function bookDownload(id, btn){
     const blob = await sealedGet(r.file);
     const key = await crypto.subtle.importKey("raw", Uint8Array.from(atob(r.key), c=>c.charCodeAt(0)), "AES-GCM", false, ["decrypt"]);
     const pdf = await crypto.subtle.decrypt({name:"AES-GCM", iv: blob.slice(0,12), additionalData: new TextEncoder().encode("bk-"+id)}, key, blob.slice(12));
-    savePdf(pdf, b.dl || ("LearnWithAnil-" + id + ".pdf"), t0);
+    savePdf(pdf, b.dl || ("LearnWithAnil-" + id + ".pdf"), t0, "book=" + encodeURIComponent(id));
     track("book_download", {book: id});
   }catch(_){ toast("No connection. Please try again."); }
   finally{ if(btn){ btn.disabled = false; btn.textContent = label; } }
@@ -701,7 +715,7 @@ async function paperPdf(pid, btn){
     const blob = await sealedGet(r.file);
     const key = await crypto.subtle.importKey("raw", Uint8Array.from(atob(r.key), c=>c.charCodeAt(0)), "AES-GCM", false, ["decrypt"]);
     const pdf = await crypto.subtle.decrypt({name:"AES-GCM", iv: blob.slice(0,12), additionalData: new TextEncoder().encode(kid)}, key, blob.slice(12));
-    savePdf(pdf, bk.name, t0);
+    savePdf(pdf, bk.name, t0, "pdf=" + encodeURIComponent(pid));
     track("paper_pdf_download", {paper: pid});
   }catch(_){ toast("No connection. Please try again."); }
   finally{ if(btn){ btn.disabled = false; btn.textContent = label; } }
@@ -1694,6 +1708,7 @@ function linkAction(sp){   // a link to this exam with ?buy / ?pdf / ?mock / ?se
   const rs = sp.get("res"); if(rs){ openResult(0, rs); return true; }
   const bk = sp.get("buy"); if(bk==="pyq" || bk==="mock" || bk==="combo"){ openPay(bk); return true; }
   const pd = sp.get("pdf"); if(pd && (DATA.pdfs||{})[pd]){ paperPdf(pd); return true; }
+  const bo = sp.get("book"); if(bo && (DATA.notes||[]).some(b=>b.id===bo)){ go("notes"); bookDownload(bo); return true; }
   const mk = sp.get("mock"); if(mk && /^[a-z0-9-]+$/.test(mk)){ startMock(mk, sp.get("part")||"", sp.get("mode")||"", !!sp.get("resume")); return true; }
   const sec = sp.get("sec"); if(sec && SUBJ[sec]){ if(sp.get("resume") && runRestore("sec:"+sec)) return true; startQuiz(shuffle(freeOnly(QS.filter(q=>q.s===sec && isMCQ(q)).map(q=>q.id))), SUBJ[sec].name+" · PYQ sectional", "test", "sectional", null, "sec:"+sec); return true; }
   const pp = sp.get("practice"); if(pp && PMAP[pp]){ if(sp.get("resume") && runRestore("paper:"+pp)) return true; startQuiz(QS.filter(q=>q.p===pp).map(q=>q.id), PMAP[pp].title, "practice", "paper", PMAP[pp].mins, "paper:"+pp); return true; }
@@ -3165,6 +3180,8 @@ function start(data){
     if(bk==="pyq" || bk==="mock" || bk==="combo"){ history.replaceState(null, "", location.pathname); syncLang(); render(); openPay(bk); return; }
     const pd = sp.get("pdf");   // ?pdf=<paper id>: that paper's booklet PDF (All-in-One Pass), from the PYQs page
     if(pd && (DATA.pdfs||{})[pd]){ history.replaceState(null, "", location.pathname); syncLang(); if(PAPERS.some(p=>p.id===pd)) go("papers"); else render(); setTimeout(()=>paperPdf(pd), 300); return; }
+    const bo = sp.get("book");   // ?book=<book id>: download that study book (the app's "Open in Chrome", 2 Jan 2027)
+    if(bo && (DATA.notes||[]).some(b=>b.id===bo)){ history.replaceState(null, "", location.pathname); syncLang(); go("notes"); setTimeout(()=>bookDownload(bo), 300); return; }
     const rs = sp.get("res");   // ?res=<test key>: that test's last saved result (the "View result" link on the mock-test and PYQ pages)
     if(rs){ history.replaceState(null, "", location.pathname); syncLang(); render(); openResult(0, rs); return; }
     const mk = sp.get("mock");  // ?mock=<mock id>[&part=ari|rea|gs]: a Mission Khaki mock or one of its sections
