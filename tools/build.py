@@ -15412,7 +15412,7 @@ MOCK_PACKS = {
                           '(the explanation names it): the same topic and type, with new numbers or a different fact. The real papers are on the previous-papers page, in the same pass.',
                           'Each mock follows the pattern of those papers: 100 questions, 100 marks, 90 minutes. In the real exam one-third of a mark is cut for each wrong answer.',
                           'Every question and every explanation is in English and Hindi. Your score, accuracy and topic-wise analysis come after each mock.'],
-                   mocks=[dict(id=f'bk-rrbdmk-{i}', name=f'Mock {i}', qn=100, mins=90, live=(i <= 1),   # Mock 1 on 28 Dec 2026
+                   mocks=[dict(id=f'bk-rrbdmk-{i}', name=f'Mock {i}', qn=100, mins=90, live=True,   # Mock 1 on 28 Dec 2026, Mocks 2-5 on 2 Jan 2027
                                parts=[('sci', 'General Science', ['sci']), ('qa', 'Mathematics', ['qa']), ('rea', 'General Intelligence & Reasoning', ['rea']),
                                       ('ga', 'General Awareness & Current Affairs', ['ga'])]) for i in range(1, 6)]),
   'upsc-prelims': dict(id='bk-upscpre', name='Lakshya Prelims', price=149, src='upsc-prelims-mocks', dir='upsc-prelims', langs='English &amp; Hindi',
