@@ -15375,7 +15375,7 @@ MOCK_PACKS = {
                           'environment and disaster management 10, history and Telangana heritage 15, polity, policies, economy and society 19, reasoning 26 and English 23.',
                           'Questions and explanations are in English and Telugu (the English-language questions are in English only). Your score, accuracy and '
                           'topic-wise analysis come after each mock.'],
-                   mocks=[dict(id=f'bk-tgg2mk-{i}', name=f'Test {i} · Paper I', group=f'Test {i}', qn=150, mins=150, live=(i <= 1),   # Test 1 on 28 Dec 2026
+                   mocks=[dict(id=f'bk-tgg2mk-{i}', name=f'Test {i} · Paper I', group=f'Test {i}', qn=150, mins=150, live=(i <= 2),   # Test 1 on 28 Dec 2026, Test 2 on 2 Jan 2027
                                parts=[('cur', 'Current Affairs & International Relations', ['cur', 'irl']), ('sci', 'Science & Environment', ['sci', 'env']),
                                       ('gs', 'History, Geography, Polity & Economy', ['ih', 'tsh', 'geo', 'pol', 'tsp', 'eco', 'dev', 'soc']),
                                       ('men', 'Reasoning', ['men']), ('eng', 'English', ['eng'])]) for i in range(1, 6)]),
