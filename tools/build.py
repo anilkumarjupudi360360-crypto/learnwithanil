@@ -16058,10 +16058,10 @@ MOCK_PACKS = {
                            'A wrong answer costs one-third of the marks in the real exam, so practise skipping blind guesses. Your score, accuracy '
                            'and topic-wise analysis come after each paper.'],
                     mocks=[m for i in range(1, 11) for m in (
-                        dict(id=f'bk-prnda-{i}a', name=f'Mock {i} · Mathematics', group=f'Mock {i}', qn=120, mins=150, live=(i <= 5),   # Mock 1 on 27 Nov 2026; Mocks 2 to 5 on 2 Jan 2027
+                        dict(id=f'bk-prnda-{i}a', name=f'Mock {i} · Mathematics', group=f'Mock {i}', qn=120, mins=150, live=(i <= 10),   # Mock 1 on 27 Nov 2026; Mocks 2 to 10 on 2 Jan 2027, series complete
                              parts=[('alg', 'Algebra, Matrices & Trigonometry', ['alg', 'mat', 'trg']), ('cal', 'Analytical Geometry & Calculus', ['ag', 'cal']),
                                     ('vsp', 'Vectors, Statistics & Probability', ['vec', 'sp'])]),
-                        dict(id=f'bk-prnda-{i}b', name=f'Mock {i} · General Ability Test', group=f'Mock {i}', qn=150, mins=150, live=(i <= 5),
+                        dict(id=f'bk-prnda-{i}b', name=f'Mock {i} · General Ability Test', group=f'Mock {i}', qn=150, mins=150, live=(i <= 10),
                              parts=[('eng', 'Part A · English', ['eng']), ('sci', 'Physics, Chemistry & Biology', ['phy', 'chm', 'bio']),
                                     ('sst', 'History, Geography, Polity & Current Events', ['his', 'geo', 'pol', 'cur'])]))]),
   # Anil, 22 Nov 2026: "pls start mock test series for gujarat exam...and 2 tests". Chose the name "Girnar CCE", new questions on GSSSB's
