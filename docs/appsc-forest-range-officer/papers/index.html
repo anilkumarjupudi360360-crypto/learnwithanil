@@ -15,7 +15,7 @@
 <script src="/shared/fe0c507dd100.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-PN0QCDCJBL"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN0QCDCJBL");</script>
-<script src="/shared/841be1ac4339.js"></script>
+<script src="/shared/4c395506314a.js"></script>
 <link rel="canonical" href="https://learnwithanil.in/appsc-forest-range-officer/papers/">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Learn with Anil"><meta property="og:title" content="APPSC FRO Previous Year Question Papers with Answers – All 8 Papers | Learn with Anil"><meta property="og:description" content="8 APPSC FRO previous year question papers (2019–2025), 1,182 questions with the answers from APPSC&#x27;s final keys, free to read: Screening Test 2025, Mains 2023 Paper 1 General Studies &amp; Mental Ability, Mains 2023 General Forestry 1, Mains 2023 General Forestry 2, Mains 2020 General Studies &amp; Mental Ability, Mains 2020 General Forestry 1, Mains 2020 General Forestry 2, Screening Test 2019."><meta property="og:url" content="https://learnwithanil.in/appsc-forest-range-officer/papers/"><meta property="og:image" content="https://learnwithanil.in/anil.jpg"><meta name="twitter:card" content="summary">
@@ -670,6 +670,16 @@ function savePdf(pdf, name, t0, again){
   x.style.cssText = "border:0;background:none;font-size:18px;cursor:pointer;color:#555";
   a.addEventListener("click", ()=>{ setTimeout(()=>box.remove(), 300); toast("Your PDF is downloading. For your personal study only."); });
   x.addEventListener("click", ()=>box.remove());
+  /* In the app, a file saved from the page can come out cut short (students got 20 of 144 pages, 2 Jan 2027), so the app hands the
+     whole file to Android's share sheet instead (Save to Files / Drive / WhatsApp); phones without it keep the link. */
+  let file = null;
+  try{ file = new File([pdf], name, {type:"application/pdf"}); if(!(twa && navigator.canShare && navigator.canShare({files:[file]}))) file = null; }catch(_){ file = null; }
+  if(file){
+    a.textContent = "⬇ Save / share PDF"; a.removeAttribute("download"); a.href = "#";
+    a.addEventListener("click", ev=>{ ev.preventDefault(); ev.stopImmediatePropagation();
+      navigator.share({files:[file], title:name}).then(()=>{ box.remove(); toast("Saved. For your personal study only."); }).catch(()=>{}); }, true);
+    t.textContent = "✓ Your PDF is ready (" + Math.round(pdf.byteLength/1048576*10)/10 + " MB).";
+  }
   box.append(t, a);
   if(twa && again){
     const web = "https://" + location.host + location.pathname + "?" + again;
@@ -677,7 +687,7 @@ function savePdf(pdf, name, t0, again){
     c.href = "intent://" + location.host + location.pathname + "?" + again + "#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=" + encodeURIComponent(web) + ";end";
     c.style.cssText = "border:2px solid #0E7A43;color:#0E7A43;padding:7px 14px;border-radius:8px;font-weight:700;text-decoration:none";
     const h = document.createElement("span"); h.style.cssText = "flex-basis:100%;font-size:13px;color:#555";
-    h.textContent = "If the PDF does not save in the app, tap Open in Chrome: it downloads there.";
+    h.textContent = file ? "Tap Save / share PDF and choose Files, Drive or Downloads. If pages are missing, tap Open in Chrome: it downloads there." : "If the PDF does not save in the app, or pages are missing, tap Open in Chrome: it downloads there.";
     box.append(c, x, h);
   } else box.append(x);
   document.body.appendChild(box);
